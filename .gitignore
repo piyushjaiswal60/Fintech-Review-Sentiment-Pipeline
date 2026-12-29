@@ -7,3 +7,5 @@ __pycache__/
 .pytest_cache/
 data/backup_*.json
 data/sample_reviews*.csv
+# Power BI workbooks can include cached review data.
+*.pbix
